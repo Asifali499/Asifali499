@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Asifali499/Asifali499/main/id-card.svg" width="420" alt="ID card" />
+  <img src="https://raw.githubusercontent.com/Asifali499/Asifali499/main/id-card.svg" width="1020" alt="ID card" />
 </div>
 <div align="center">
 
