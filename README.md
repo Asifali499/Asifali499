@@ -4,17 +4,23 @@
 <div align="center">
 
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&text=Asif%20Ali&fontSize=50&animation=fadeIn)
+<div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Hi,+I'm+Asif+Ali;I+love+coding;Welcome+to+my+profile)
+![Animated header](https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:7B2FFF,100:FF00A8&height=220&section=header&text=Asif%20Ali&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Code%20%7C%20Create%20%7C%20Repeat&descAlignY=60&descSize=18)
 
-![Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Asifali499&theme=radical)
-![Streak](https://streak-stats.demolab.com/?user=Asifali499&theme=radical)
-  
+![Typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=700&color=00F5FF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Asif+Ali;I+turn+ideas+into+code;Always+building+something+new;Welcome+to+my+GitHub)
+
+<br />
+
+![Profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Asifali499&theme=radical)
+![GitHub streak](https://streak-stats.demolab.com/?user=Asifali499&theme=radical&hide_border=true)
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asifali499/Asifali499/output/github-snake-dark.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/Asifali499/Asifali499/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Asifali499/Asifali499/output/github-snake.svg" />
+  <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/Asifali499/Asifali499/output/github-snake.svg" width="100%" />
 </picture>
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contributions" width="100%" />
+</div>
 
 </div>
