@@ -13,7 +13,7 @@
 <br />
 
 ![Profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Asifali499&theme=radical)
-![GitHub streak](https://streak-stats.demolab.com/?user=Asifali499&theme=radical&hide_border=true)
+![GitHub streak](https://streak-stats.demolab.com/?user=Asifali499&theme=radical&hide_border=true&cache_seconds=21600)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asifali499/Asifali499/output/github-snake-dark.svg" />
